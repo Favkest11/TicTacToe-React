@@ -1,0 +1,55 @@
+
+#bro {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f7f7f7;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.square {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid black;
+  display: grid;
+  place-items: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.square:hover {
+  background: #eaeaea;
+  transform: scale(1.05);
+}
+
+
+#reset-btn {
+  margin-top: 5vh;
+  padding: 10px 25px;
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#reset-btn:hover {
+  background-color: #005fcc;
+}
